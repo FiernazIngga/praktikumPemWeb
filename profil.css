@@ -1,0 +1,89 @@
+* {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: green;
+    height: 100%;
+}
+
+.container-besar {
+    padding: 0 7em 0 7em;
+}
+
+.buatwb {
+    background-color: rgb(32, 32, 245);
+    color: yellow;
+    height: 5em;
+    display: flex;
+    margin: 0;
+    align-items: center;
+    padding-left: 2em;
+}
+
+.container-nav {
+    height: 5em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(44, 43, 43);
+}
+
+ul {
+    width: 100%;;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    list-style-type: none;
+    padding: 0;
+    margin-left: 4em;
+}
+
+li a {
+    margin-right: 4em;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.isi {
+    background-color: white;
+    height: auto;
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+table {
+    margin: 7em 0 7em 0;
+}
+
+tr td {
+    font-size: 40px;
+    font-weight: 400;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+tr td:first-child {
+    width: 6em;
+}
+
+tr td:last-child {
+    width: 15em;
+}
+
+.bawah-lupanamane {
+    background-color: rgb(44, 43, 43);
+    height: 6em;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.bawah-lupanamane p {
+    margin-left: 4em;
+    font-size: 25px;
+}
